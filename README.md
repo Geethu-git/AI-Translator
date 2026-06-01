@@ -7,6 +7,10 @@ Language differences often create communication challenges in education, travel,
 
 This project was developed as a student project to explore modern web development technologies, API integration, and user-centric application design.
 
+<img width="1920" height="841" alt="image" src="https://github.com/user-attachments/assets/718d3cd1-abf6-43b1-8cc8-7dffb577b84a" />
+<img width="1278" height="658" alt="image" src="https://github.com/user-attachments/assets/8582889b-1c5a-4fb0-b5af-946b71d6bcdc" />
+
+
 ## 🚀 Features
 
 - Real-time text translation
